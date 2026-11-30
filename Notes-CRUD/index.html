@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📝 Notes Manager</h1>
+        <p>Organize your thoughts, one note at a time.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Note Section -->
+        <section class="note-form">
+            <h2 id="formTitle">Create a New Note</h2>
+
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Enter note title"
+            >
+
+            <textarea
+                id="noteContent"
+                placeholder="Write your note here..."
+            ></textarea>
+
+            <button id="saveBtn" onclick="saveNote()">
+                Add Note
+            </button>
+        </section>
+
+        <!-- Search Section -->
+        <section class="notes-section">
+            <div class="notes-header">
+                <h2>My Notes</h2>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search notes..."
+                >
+            </div>
+
+            <!-- Notes will appear here -->
+            <div id="notesContainer" class="notes-container">
+            </div>
+
+            <p id="emptyMessage">No notes available. Create your first note!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ by Aditi Somkuwar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
